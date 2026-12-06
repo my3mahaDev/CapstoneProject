@@ -190,6 +190,7 @@ Actions performed:
 - Removed orphan recharge records
 - Standardized recharge status values
 - Reconstructed invalid recharge amounts using subscriber recharge information
+
 | Cleaning Rule | Impact |
 |---------------|---------|
 | Removed exact duplicate recharge rows | 60 rows removed |
