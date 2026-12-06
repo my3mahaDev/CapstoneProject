@@ -39,17 +39,17 @@ Run below commands(do not copy backticks `) in PowerShell from the repository ro
 
 The first Part D retrieval run downloads the sentence-transformer embedding model if it is not already cached.
 
-Versions used: 
-Python 3.12.5
-pandas 3.1.1
-NumPy 2.5.5
-scikit-learn 1.9.1
-Pydantic 2.14.4
-langchain-core 1.8.5
-ChromaDB 1.5.9
-sentence-transformers 6.3.0
-joblib 1.6.0
-SQLite 3.45.3.
+Versions used:
+- Python 3.12.5
+- pandas 3.1.1
+- NumPy 2.5.5
+- scikit-learn 1.9.1
+- Pydantic 2.14.4
+- langchain-core 1.8.5
+- ChromaDB 1.5.9
+- sentence-transformers 6.3.0
+- joblib 1.6.0
+- SQLite 3.45.3
 
 ## Part A - Data Foundation
 
